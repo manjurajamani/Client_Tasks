@@ -29,4 +29,4 @@ The client must confirm the real numbers before testing.
 
 ## What I checked myself
 
-[Write here after checking: for example, "I checked the cost calculation: ₹6,00,000 ÷ 12 = ₹50,000 per month. I checked the 70% saving: ₹35,000 saved, ₹15,000 left. I checked that the test plan covers pressure test, fatigue test, acceptance limits, and sample size."]
+I checked the cost calculation: ₹6,00,000 ÷ 12 = ₹50,000 per month. I checked the 70% saving: ₹35,000 saved, ₹15,000 left. I checked that the test plan covers pressure test, fatigue test, acceptance limits, and sample size.
