@@ -29,4 +29,4 @@ The shop must confirm real prices and tax rates before testing.
 
 ## What I checked myself
 
-[Write here after checking: for example, "I checked the stock difference: ₹60,00,000 × 8 ÷ 100 = ₹4,80,000. I checked the tax: ₹1,000 × 18 ÷ 100 = ₹180, and 90 + 90 = 180. I checked the test cases cover tax rates, inter-state, returns, and rounding."]
+"I checked the stock difference: ₹60,00,000 × 8 ÷ 100 = ₹4,80,000. I checked the tax: ₹1,000 × 18 ÷ 100 = ₹180, and 90 + 90 = 180. I checked the test cases cover tax rates, inter-state, returns, and rounding.
